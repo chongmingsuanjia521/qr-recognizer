@@ -1,0 +1,6 @@
+Pillow>=10.0
+zxing-cpp>=2.2
+opencv-python-headless>=4.9
+tkinterdnd2>=0.4
+pystray>=0.19
+pywin32>=306
